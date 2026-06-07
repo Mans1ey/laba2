@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.lb2.controller.GameController"
+      spacing="10" alignment="TOP_CENTER">
+
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10"/>
+    </padding>
+
+    <HBox spacing="20" alignment="CENTER">
+        <Label fx:id="scoreLabel" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #2196F3;" text="Счет: 0"/>
+        <Label fx:id="statusLabel" style="-fx-font-size: 14px; -fx-text-fill: #4CAF50;" text="Игра активна"/>
+        <Button fx:id="resetButton" style="-fx-background-color: #FF9800; -fx-text-fill: white; -fx-font-weight: bold;" text="Новая игра"/>
+    </HBox>
+
+    <Pane fx:id="gamePane" prefWidth="800" prefHeight="600"
+          style="-fx-background-color: #f0f0f0; -fx-border-color: #cccccc; -fx-border-width: 2px;">
+        <Circle fx:id="ball" radius="30" fill="#F44336" stroke="#B71C1C"/>
+    </Pane>
+
+    <Label text="🎯 Кликни по шарику | 🏃 Шарик убегает от мыши | 👆 Двойной клик по полю - пауза"
+           style="-fx-font-size: 12px; -fx-text-fill: #666666;"/>
+</VBox>
